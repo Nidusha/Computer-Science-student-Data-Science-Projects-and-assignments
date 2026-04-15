@@ -1,2 +1,2 @@
-# Computer-Science-student-Data-Science-Projects-and-assignments
+Data-Visualisation
 Portfolio repository showcasing my projects in Data Visualisation
